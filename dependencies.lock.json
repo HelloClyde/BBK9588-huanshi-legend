@@ -1,0 +1,16 @@
+{
+  "sdk": {
+    "url": "https://github.com/HelloClyde/BBK9588-bda-sdk.git",
+    "commit": "0b27a08f9596c3384b9202e52da243715592b74a"
+  },
+  "toolchain": {
+    "version": "15.2.0",
+    "archive": "g++-mipsel-none-elf-15.2.0.zip",
+    "sha256": "8ba866e25c9826ee04ab4310365d264e3e73769e3738bb58ae38fd6740b7ee8d"
+  },
+  "original": {
+    "sha256": "f7219061820b0880b74d1b3dff3bed1dcf3f851a0ee43e8e2cb9d7cdbeee0ebf",
+    "resource_offset": 911252,
+    "resource_sha256": "43eccf8b20b18f0a75d3a510e2146972094e2c28287b72b6bdb39cd7db6c3061"
+  }
+}

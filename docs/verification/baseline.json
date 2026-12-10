@@ -1,0 +1,46 @@
+{
+  "target": "BBK 9588 / MIPS32 little endian / BDA",
+  "native_image_sha256": "a45041ef2318af4dab830ea4d95d1bb87d63a5e21565b0aefece5024dc0402cd",
+  "executable_sha256": "055ab02ce954ad880511f1f1a01ea7dc1f7442bbd1a274a58d28fb674a2247a4",
+  "display": {
+    "logical": [
+      320,
+      240
+    ],
+    "lcd_storage": [
+      240,
+      320
+    ],
+    "scale": 1,
+    "gray_levels": 4,
+    "resource_scaling": false
+  },
+  "native_cpu_numeric": {
+    "cases": 870,
+    "routines": 15,
+    "scope": "original C33 instructions versus MIPS32-compiled C, independent CPU emulation",
+    "raw_sha256": "a45041ef2318af4dab830ea4d95d1bb87d63a5e21565b0aefece5024dc0402cd",
+    "result": "passed",
+    "failures": []
+  },
+  "pixel_fidelity": {
+    "result": "passed",
+    "raw_sha256": "a45041ef2318af4dab830ea4d95d1bb87d63a5e21565b0aefece5024dc0402cd",
+    "source_pixels": 76800,
+    "lcd_pixels": 76800,
+    "scale": 1,
+    "gray_counts": [
+      40064,
+      5241,
+      21182,
+      10313
+    ],
+    "framebuffer_support_level": 2,
+    "source_sha256": "5be917935689363597e9b7822d788134ddd7fec29588394cd92854d8ee7a19a9",
+    "differences": 0,
+    "first_differences": []
+  },
+  "hardware_tested": false,
+  "full_game_completion_tested": false,
+  "scope": "Historical baseline, before the canonical resource directory and clean SDK submodule"
+}

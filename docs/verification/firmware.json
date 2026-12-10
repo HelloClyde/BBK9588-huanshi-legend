@@ -1,0 +1,1017 @@
+{
+  "result": "passed",
+  "sdk_commit": "0b27a08f9596c3384b9202e52da243715592b74a",
+  "bda_sha256": "e726be27261affca8129298ce62dcb2bfd3a99eacacf6c7b96b365b2e1729ce6",
+  "native_image_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0",
+  "firmware_sha256": "02a16107b11a3281067871c6fe3d4c289c910d8dfa9924573dd87f00351d6525",
+  "resource_directory": "A:\\应用\\数据\\游戏\\幻世传说\\",
+  "resource_drive_in_firmware": "A",
+  "b_drive_scope": "production C host routing tests, not attached storage/hardware",
+  "checks": {
+    "regression-menus": {
+      "credits": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d856e0",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x9",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 2,
+        "hss_title_active": 0,
+        "hss_title_selection": 3,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          0,
+          0
+        ],
+        "player_name": "",
+        "saved_safe_map": 0,
+        "saved_safe_xy": [
+          0,
+          0
+        ],
+        "game_error": 0,
+        "wait_return": "0xffffffff"
+      },
+      "missing_save": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d89740",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x10",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 2,
+        "hss_title_active": 0,
+        "hss_title_selection": 1,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          0,
+          0
+        ],
+        "player_name": "",
+        "saved_safe_map": 0,
+        "saved_safe_xy": [
+          0,
+          0
+        ],
+        "game_error": 0,
+        "wait_return": "0xffffffff"
+      },
+      "touch_ok": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d86318",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x21",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 0,
+        "hss_title_active": 0,
+        "hss_title_selection": 0,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          0,
+          0
+        ],
+        "player_name": "",
+        "saved_safe_map": 0,
+        "saved_safe_xy": [
+          0,
+          0
+        ],
+        "game_error": 0,
+        "wait_return": "0x27151e8"
+      }
+    },
+    "release-gameplay": {
+      "result": "passed",
+      "intro_states": [
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d89418",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2a5",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0xe"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2ab",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2b2",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2bb",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2bf",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2c8",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2d1",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2d5",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2de",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2e2",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2eb",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2f2",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2f9",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x2fd",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d851f4",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x305",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x30e",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x315",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d851f4",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x31c",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x325",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x32c",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d851f4",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x333",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x338",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x33e",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x270247a"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x340",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x0"
+        },
+        {
+          "hss_stage": "0x4",
+          "hss_last_fault": "0x0",
+          "hss_last_service": "0x1d86318",
+          "hss_data_arena": "0x80fa3da8",
+          "game_window": "0x1",
+          "hss_frame_count": "0x340",
+          "hss_selected_drive": "0x41",
+          "hss_modal_open": 0,
+          "hss_title_active": 0,
+          "hss_title_selection": 0,
+          "resource_drive": "A",
+          "player_index": 0,
+          "player_xy": [
+            256,
+            184
+          ],
+          "player_name": "A",
+          "saved_safe_map": 287,
+          "saved_safe_xy": [
+            10,
+            22
+          ],
+          "game_error": 0,
+          "wait_return": "0x27061dc"
+        }
+      ],
+      "movements": [
+        {
+          "key_code": 4,
+          "before": [
+            256,
+            184
+          ],
+          "after": [
+            304,
+            184
+          ]
+        },
+        {
+          "key_code": 5,
+          "before": [
+            304,
+            184
+          ],
+          "after": [
+            240,
+            184
+          ]
+        },
+        {
+          "key_code": 6,
+          "before": [
+            240,
+            184
+          ],
+          "after": [
+            240,
+            172
+          ]
+        },
+        {
+          "key_code": 7,
+          "before": [
+            240,
+            172
+          ],
+          "after": [
+            240,
+            204
+          ]
+        }
+      ],
+      "raw_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0"
+    },
+    "regression-continuous-movement": {
+      "result": "passed",
+      "movements": [
+        {
+          "key": 4,
+          "before": [
+            240,
+            204
+          ],
+          "after": [
+            272,
+            204
+          ]
+        },
+        {
+          "key": 5,
+          "before": [
+            272,
+            204
+          ],
+          "after": [
+            176,
+            204
+          ]
+        },
+        {
+          "key": 4,
+          "before": [
+            176,
+            204
+          ],
+          "after": [
+            248,
+            204
+          ]
+        },
+        {
+          "key": 5,
+          "before": [
+            248,
+            204
+          ],
+          "after": [
+            176,
+            204
+          ]
+        },
+        {
+          "key": 6,
+          "before": [
+            176,
+            204
+          ],
+          "after": [
+            176,
+            172
+          ]
+        },
+        {
+          "key": 7,
+          "before": [
+            176,
+            172
+          ],
+          "after": [
+            176,
+            220
+          ]
+        },
+        {
+          "key": 4,
+          "before": [
+            176,
+            220
+          ],
+          "after": [
+            248,
+            220
+          ]
+        },
+        {
+          "key": 5,
+          "before": [
+            248,
+            220
+          ],
+          "after": [
+            152,
+            220
+          ]
+        }
+      ]
+    },
+    "release-save": {
+      "result": "passed",
+      "before": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d86318",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x41e",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 0,
+        "hss_title_active": 0,
+        "hss_title_selection": 0,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          152,
+          220
+        ],
+        "player_name": "A",
+        "saved_safe_map": 287,
+        "saved_safe_xy": [
+          10,
+          22
+        ],
+        "game_error": 0,
+        "wait_return": "0x27061dc"
+      },
+      "after": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d86318",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x426",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 0,
+        "hss_title_active": 1,
+        "hss_title_selection": 1,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          152,
+          220
+        ],
+        "player_name": "A",
+        "saved_safe_map": 287,
+        "saved_safe_xy": [
+          10,
+          22
+        ],
+        "game_error": 0,
+        "wait_return": "0x270be96"
+      },
+      "raw_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0"
+    },
+    "release-saved-file": {
+      "path": "A:\\应用\\数据\\游戏\\幻世传说\\fml.sav",
+      "bytes": 52937,
+      "sha256": "a7957213f10df806b2d343e4834149337fca0dd82f9720278266a16e4c6cb4d3",
+      "safe_map": 287,
+      "safe_xy": [
+        10,
+        22
+      ]
+    },
+    "release-loaded": {
+      "result": "passed",
+      "whole_firmware_restart": true,
+      "loaded": {
+        "hss_stage": "0x4",
+        "hss_last_fault": "0x0",
+        "hss_last_service": "0x1d86318",
+        "hss_data_arena": "0x80fa3da8",
+        "game_window": "0x1",
+        "hss_frame_count": "0x9",
+        "hss_selected_drive": "0x41",
+        "hss_modal_open": 0,
+        "hss_title_active": 0,
+        "hss_title_selection": 1,
+        "resource_drive": "A",
+        "player_index": 0,
+        "player_xy": [
+          352,
+          184
+        ],
+        "player_name": "A",
+        "saved_safe_map": 287,
+        "saved_safe_xy": [
+          10,
+          22
+        ],
+        "game_error": 0,
+        "wait_return": "0x27061dc"
+      },
+      "raw_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0"
+    },
+    "release-exit": {
+      "hss_stage": "0x5",
+      "hss_last_fault": "0x0",
+      "hss_last_service": "0x1d84e38",
+      "hss_data_arena": "0x0",
+      "game_window": "0x1",
+      "hss_frame_count": "0x426",
+      "hss_selected_drive": "0x41",
+      "hss_modal_open": 0,
+      "hss_title_active": 0,
+      "hss_title_selection": 1,
+      "resource_drive": "A",
+      "raw_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0"
+    },
+    "pixel-fidelity": {
+      "result": "passed",
+      "raw_sha256": "6ed611d3a0b47d699d1ba12fd01da0de4631953df7619b55a15169268f1f69c0",
+      "source_pixels": 76800,
+      "lcd_pixels": 76800,
+      "scale": 1,
+      "gray_counts": [
+        40064,
+        5241,
+        21182,
+        10313
+      ],
+      "framebuffer_support_level": 2,
+      "source_sha256": "5be917935689363597e9b7822d788134ddd7fec29588394cd92854d8ee7a19a9",
+      "differences": 0,
+      "first_differences": []
+    }
+  },
+  "hardware_tested": false,
+  "full_game_completion_tested": false
+}

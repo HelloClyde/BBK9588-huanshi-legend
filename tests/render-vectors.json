@@ -1,0 +1,248 @@
+{
+  "provenance": "Original C33 CPU execution, including the full-width DMA branch",
+  "seed": 9188,
+  "source_bytes": 19200,
+  "background_bytes": 19200,
+  "vectors": [
+    {
+      "pc": "0x100",
+      "params": [
+        0,
+        0,
+        16,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "d59e37338851dee662e7cc2f0588914acce9d93c68ae97f2cfc8299d7769f4fe"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        8,
+        4,
+        24,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "bf3b9f709a6639b6e63ec3f84be2e8b4070354d87de97523950557de08eeb739"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        1,
+        8,
+        16,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "d347da69d0596c680df04713b377a12e52e44d254faedd021e27ea406547115d"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        3,
+        12,
+        32,
+        24,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "d347da69d0596c680df04713b377a12e52e44d254faedd021e27ea406547115d"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        12,
+        20,
+        16,
+        16,
+        1
+      ],
+      "differences": 0,
+      "expected_sha256": "cbe25751e552aa7594c6c4c0053cd46babe420d43a708def69e8e1ca9495f418"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        15,
+        25,
+        24,
+        16,
+        2
+      ],
+      "differences": 0,
+      "expected_sha256": "d347da69d0596c680df04713b377a12e52e44d254faedd021e27ea406547115d"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        13,
+        30,
+        16,
+        16,
+        3
+      ],
+      "differences": 0,
+      "expected_sha256": "d347da69d0596c680df04713b377a12e52e44d254faedd021e27ea406547115d"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        4,
+        36,
+        32,
+        32,
+        4
+      ],
+      "differences": 0,
+      "expected_sha256": "08f761601376ef291497705d29dbbb73abd77d17d8486ebc2e5c67c6f10d6a94"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        0,
+        0,
+        320,
+        240,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "5c7494acfb136f07e788a0ee6d16d1b9ea3c25830d6d49ea4c97234d6fe4f3d9"
+    },
+    {
+      "pc": "0x100",
+      "params": [
+        0,
+        0,
+        320,
+        80,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "517328a3a58b7aa4e58af3b22a3178532063b081961ec544c35e6316f2a1ae8b"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        0,
+        0,
+        16,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "5cd3c9eafe48c3db932debfb0c6b8bcb1579c5423b9b6ae19d2145146aa19b8d"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        8,
+        4,
+        24,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "a4492c8cd1bc1cf233b0b3d7b0dfa9ddaf4737f52682935dd1887ed0fb018621"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        1,
+        8,
+        16,
+        16,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "70da7c6612fb2c638b6f3ecd17464c03957e743294117f5e547c22e4e661d8da"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        3,
+        12,
+        32,
+        24,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "17d3aff8434999bd77a8e9b8120588827d4a1e42325dd13455e06a244e42955d"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        12,
+        20,
+        16,
+        16,
+        1
+      ],
+      "differences": 0,
+      "expected_sha256": "8e9259e2d8da0ec4247857dc51b7a0c84065e270fbfad247cf3242ec7e66f924"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        15,
+        25,
+        24,
+        16,
+        2
+      ],
+      "differences": 0,
+      "expected_sha256": "c166effe0464989cce5a3d0218eecb7a1ad10ff1df37a4f60b1ec768542a7e70"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        13,
+        30,
+        16,
+        16,
+        3
+      ],
+      "differences": 0,
+      "expected_sha256": "4b77107c29a8292ff482aa2a337b5630f63ab1a3f1f901c37e9d74e6553462ae"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        4,
+        36,
+        32,
+        32,
+        4
+      ],
+      "differences": 0,
+      "expected_sha256": "6ed3c9f0d46a36f351ff6c3ab1aa9a8409035d85c5f05ff83cf584689921a0eb"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        0,
+        0,
+        320,
+        240,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "1e168513cadbb0a00761ab629d1b01f66eb3244cba533039ef0bd73ad6298a6f"
+    },
+    {
+      "pc": "0x3f4",
+      "params": [
+        0,
+        0,
+        320,
+        80,
+        0
+      ],
+      "differences": 0,
+      "expected_sha256": "55824ba0389415f94d3c1a1f6a4600fbe1fa329d429e5e9884c0aee927db399b"
+    }
+  ]
+}

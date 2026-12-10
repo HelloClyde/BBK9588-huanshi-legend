@@ -1,0 +1,4 @@
+The 5x7 Latin glyph table in src/platform/9588/font.c is adapted from
+https://github.com/HelloClyde/9588-bda-loader
+commit 338cd4dcef8221f4ff5a3be7e66ce9a22948ccab
+Copyright 2026 HelloClyde. Apache-2.0. See LICENSE and LOADER-NOTICE.

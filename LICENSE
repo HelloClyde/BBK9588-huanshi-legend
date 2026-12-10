@@ -1,0 +1,21 @@
+# License scope
+
+Copyright 2026 HelloClyde.
+
+The independently authored platform adapters in src/platform/9588, ABI helpers
+in src/compat/c33, build/packaging tools, tests and project documentation are
+licensed under the Apache License, Version 2.0. The full license text is in
+licenses/Apache-2.0.txt. Existing third-party notices continue to apply.
+
+This license DOES NOT relicense the original game or the recovered game code in
+src/game, its initialized game data, story, graphics, or other original game
+content. These remain attributable to their respective rights holders. No
+redistribution license for those original materials has been established here.
+
+The SDK submodule is governed by its own license and notices. Original game
+executables, resource archives, BBK firmware, system fonts and NAND images are
+not distributed by this repository.
+
+The repository is initially private. Publishing it or distributing original
+game content requires separately resolving the rights described in NOTICE.md;
+the Apache license above is limited to the independently authored portions.
