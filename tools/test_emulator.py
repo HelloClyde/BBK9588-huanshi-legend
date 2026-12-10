@@ -55,8 +55,11 @@ def main():
             moves.append(dict(key_code=code,before=before['player_xy'],after=after['player_xy']))
         shot('release-map');record('release-gameplay',dict(result='passed',intro_states=intro,movements=moves))
     elif a.scenario=='save':
-        before=state();key(9,.3);time.sleep(.2);shot('release-save-menu')
-        key(7,.15);time.sleep(.2);key(10,.15)
+        before=state();key(9,.8)
+        # Firmware input polling can lag after loading; wait for the menu before selecting Save.
+        wait(lambda s:s.get('wait_return')=='0x2708558')
+        shot('release-save-menu')
+        key(7,.4);time.sleep(.3);key(10,.4)
         after=wait(lambda s:s.get('wait_return')=='0x270be96')
         shot('release-after-save');record('release-save',dict(result='passed',before=before,after=after))
     elif a.scenario=='load':
@@ -69,7 +72,7 @@ def main():
         shot('release-loaded');record('release-loaded',dict(result='passed',whole_firmware_restart=True,loaded=loaded))
     else:
         # Begin at the title; verify the original close sequence and native teardown.
-        key(9,.3);closed=wait(lambda s:s['hss_stage']=='0x5' and s['hss_data_arena']=='0x0')
+        key(9,.8);closed=wait(lambda s:s['hss_stage']=='0x5' and s['hss_data_arena']=='0x0')
         api('orientation',orientation='rot180')
         (OUT/'release-exit.png').write_bytes(urllib.request.urlopen(URL+'/screen.png').read())
         record('release-exit',closed)
