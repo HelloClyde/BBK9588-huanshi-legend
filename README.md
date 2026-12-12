@@ -1,13 +1,13 @@
 # 幻世传说 · BBK 9588
 
-将 9288 版《幻世传说》恢复为 C，编译成步步高 9588 原生 MIPS BDA。游戏画面为 **320×240、四级灰度，逐像素显示**。当前为实验版，仓库先保持私有。
+将 9288 版《幻世传说》恢复为 C，编译成步步高 9588 原生 MIPS BDA。游戏画面为 **320×240、四级灰度，逐像素显示**。当前为实验版。
 
 ![标题菜单，9588 固件模拟器](docs/9588-screenshots/release-title.png)
 ![地图，9588 固件模拟器](docs/9588-screenshots/release-map.png)
 
 ## 安装和操作
 
-从本仓库成功的 **Actions → Build → HuanShi9588** 下载程序制品，或按下面的命令本地构建。本次尚未创建正式 Release。
+从 [Releases](https://github.com/HelloClyde/BBK9588-huanshi-legend/releases) 下载 `幻世传说-9588.zip`，将其中的目录复制到设备 A: 或 B: 盘；安装包不包含原游戏资源。也可从成功的 **Actions → Build → HuanShi9588** 下载程序制品，或按下面的命令本地构建。
 
 ```text
 A:\应用\程序\幻世传说.bda

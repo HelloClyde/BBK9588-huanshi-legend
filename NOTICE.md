@@ -1,6 +1,6 @@
 # 来源与许可范围
 
-- 原游戏与初始化数据：来自用户提供的 9288《幻世传说》文件，输入摘要见 `dependencies.lock.json`。`src/game/` 是静态 C 恢复结果，不是原作者提供的 C 源码，不能宣称由本仓库重新许可。原游戏代码、剧情、图像的再发行许可和原团队确切署名尚缺可靠材料，当前仓库保持私有。
+- 原游戏与初始化数据：来自用户提供的 9288《幻世传说》文件，输入摘要见 `dependencies.lock.json`。`src/game/` 是静态 C 恢复结果，不是原作者提供的 C 源码，不能宣称由本仓库重新许可。原游戏代码、剧情、图像的再发行许可和原团队确切署名尚缺可靠材料。
 - 9188 函数名与调用关系参考：[SolitaryGuestMing/huanshi-legend-reverse-ios](https://github.com/SolitaryGuestMing/huanshi-legend-reverse-ios)。移植逻辑来自 9288 C33 文件；没有将其 MIPS 模拟器加入本程序。
 - 新写的平台适配、显式 ABI/算术辅助、构建工具和测试：Copyright 2026 HelloClyde，Apache-2.0，范围见根目录 `LICENSE`。
 - 5×7 拉丁字形：参考 HelloClyde 的 [9588-bda-loader](https://github.com/HelloClyde/9588-bda-loader) 固定提交 `338cd4dcef8221f4ff5a3be7e66ce9a22948ccab`。保留 `licenses/LOADER-NOTICE` 和 `licenses/LOADER-SOURCE.txt`。汉字运行时读取设备自有字库，不随仓库分发。
