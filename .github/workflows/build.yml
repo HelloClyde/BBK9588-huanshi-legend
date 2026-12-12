@@ -62,7 +62,11 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: HuanShi9588
-          path: dist/*
+          path: |
+            dist/HuanShi9588.bda
+            dist/HuanShi9588.zip
+            dist/manifest.json
+            dist/SHA256SUMS.txt
           archive: true
           if-no-files-found: error
           retention-days: 14

@@ -30,13 +30,13 @@ python tools/package.py --resources assets/hs.lib
 
 程序先探测 `A:\应用\数据\游戏\幻世传说\hs.lib`，再探测 B 盘相同路径。资源一旦选定，所有存档读写、删除和重命名都映射到该盘同目录的 `fml.sav`。不向另一盘悄悄新建第二份存档。原版 `A:\fml.sav` 或早期实验版 `A:\HSS\fml.sav` 需要用户自行复制到新目录，不自动覆盖或迁移。
 
-无 `--resources` 的程序安装包不包含原资源；有该参数时，打包器只接受已验证的资源摘要。ZIP 文件顺序、时间和权限固定；`manifest.json` 与 `SHA256SUMS.txt` 针对实际交付文件生成。
+无 `--resources` 的程序安装包不包含原资源；有该参数时，打包器只接受已验证的资源摘要。ZIP 文件顺序、时间和权限固定；`manifest.json` 与 `SHA256SUMS.txt` 针对实际交付文件生成。发布文件名使用 `HuanShi9588.bda` 和 `HuanShi9588.zip`，避免 GitHub 自动删除中文资产名；ZIP 内保留设备使用的中文路径。
 
 ## CI 与发布
 
 main/PR 和手动构建运行路径单元测试、原生编译、BDA 校验、870 组 MIPS CPU 数值对照及程序打包，上传临时 artifact。编译 job 不运行完整固件，也不下载原游戏或 NAND。
 
-标签 `v` 加 `VERSION` 中的版本号触发预发布 Release；Release 只使用该次成功构建的同一份 artifact。普通构建权限仅为 `contents: read`，发布 job 单独取得写权限。当前初始私有仓库不主动创建标签或 Release。
+标签 `v` 加 `VERSION` 中的版本号触发预发布 Release；Release 只使用该次成功构建的同一份 artifact。普通构建权限仅为 `contents: read`，发布 job 单独取得写权限。
 
 ## 本地测试
 

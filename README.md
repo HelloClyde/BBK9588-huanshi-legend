@@ -7,7 +7,7 @@
 
 ## 安装和操作
 
-从 [Releases](https://github.com/HelloClyde/BBK9588-huanshi-legend/releases) 下载 `幻世传说-9588.zip`，将其中的目录复制到设备 A: 或 B: 盘；安装包不包含原游戏资源。也可从成功的 **Actions → Build → HuanShi9588** 下载程序制品，或按下面的命令本地构建。
+从 [Releases](https://github.com/HelloClyde/BBK9588-huanshi-legend/releases) 下载 `HuanShi9588.zip`，将其中的目录复制到设备 A: 或 B: 盘；安装包不包含原游戏资源。若单独下载 `HuanShi9588.bda`，将它改名为 `幻世传说.bda` 并放到下面的程序目录。也可从成功的 **Actions → Build → HuanShi9588** 下载程序制品，或按下面的命令本地构建。
 
 ```text
 A:\应用\程序\幻世传说.bda
@@ -36,7 +36,7 @@ python tools/build.py
 python tools/package.py
 ```
 
-输出 `dist/幻世传说.bda`、`dist/幻世传说-9588.zip` 和 `dist/SHA256SUMS.txt`。需要包含自己本地资源的安装包时，先运行提取命令，再用 `python tools/package.py --resources assets/hs.lib`。原始 EXE、资源库、系统字库、NAND、工具链和个人存档都不会进入 Git。
+构建输出 `dist/幻世传说.bda`；打包生成供分发的 `dist/HuanShi9588.bda`、`dist/HuanShi9588.zip`、`dist/manifest.json` 和 `dist/SHA256SUMS.txt`。需要包含自己本地资源的安装包时，先运行提取命令，再用 `python tools/package.py --resources assets/hs.lib`。原始 EXE、资源库、系统字库、NAND、工具链和个人存档都不会进入 Git。
 
 构建细节、固定版本和本地验证方法见 [构建说明](docs/build.md)、[验证记录](docs/validation.md) 与 [依赖锁定](dependencies.lock.json)。
 

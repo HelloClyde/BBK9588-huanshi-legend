@@ -63,9 +63,12 @@ def package(resources=None):
                   files={name:digest(data) for name,data in entries.items()})
     (dist / "manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     entries["manifest.json"] = (dist / "manifest.json").read_bytes()
-    output = dist / "幻世传说-9588.zip"
+    # GitHub strips Chinese characters from uploaded asset names; keep Chinese paths inside the ZIP.
+    release_bda = dist / "HuanShi9588.bda"
+    release_bda.write_bytes(bda.read_bytes())
+    output = dist / "HuanShi9588.zip"
     write_zip(output, entries)
-    files = [bda, output, dist/"manifest.json"]
+    files = [release_bda, output, dist/"manifest.json"]
     (dist/"SHA256SUMS.txt").write_text("\n".join(digest(p.read_bytes())+"  "+p.name for p in files)+"\n", encoding="utf-8")
     return output
 
